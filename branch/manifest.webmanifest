@@ -1,4 +1,5 @@
 {
+ "id": "./",
  "name": "SMART ABSENCE — فرع الإدارة",
  "short_name": "فرع الإدارة",
  "lang": "ar",
@@ -7,7 +8,7 @@
  "scope": "./",
  "display": "standalone",
  "background_color": "#dbe8f5",
- "theme_color": "#123456",
+ "theme_color": "#1b7a43",
  "icons": [
   {
    "src": "icon-192.png",
@@ -25,6 +26,5 @@
    "sizes": "any",
    "type": "image/svg+xml"
   }
- ],
- "id": "./"
+ ]
 }

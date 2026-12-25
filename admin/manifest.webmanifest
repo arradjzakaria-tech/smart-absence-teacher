@@ -1,6 +1,7 @@
 {
- "name": "SMART ABSENCE — الأستاذ",
- "short_name": "غيابات الأستاذ",
+ "id": "./",
+ "name": "SMART ABSENCE — الإدارة",
+ "short_name": "إدارة الغيابات",
  "lang": "ar",
  "dir": "rtl",
  "start_url": "./",
