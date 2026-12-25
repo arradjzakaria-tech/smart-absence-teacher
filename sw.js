@@ -1,5 +1,5 @@
 // صفحة الاختيار فقط؛ لكل تطبيق عامله الخاص في مجلده. يحفظ الصفحة ليفتح دون إنترنت، ويحدّثه حين تتوفر الشبكة
-const C = 'sa-home-22.0', F = ['./', 'icon.svg'];
+const C = 'sa-home-22.1', F = ['./', 'icon.svg'];
 self.addEventListener('install', (e) => e.waitUntil(caches.open(C).then((c) => c.addAll(F)).then(() => self.skipWaiting())));
 self.addEventListener('activate', (e) => e.waitUntil(caches.keys().then((k) => Promise.all(k.filter((x) => x.startsWith('sa-home-') && x !== C).map((x) => caches.delete(x)))).then(() => self.clients.claim())));
 self.addEventListener('fetch', (e) => {
